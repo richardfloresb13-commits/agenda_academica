@@ -1,0 +1,141 @@
+{
+  "version_git": "d0145ac7deba31b745bdd16bee136e467eb69428",
+  "inicio_santiago": "2026-12-09T20:48-03:00",
+  "entrega_santiago": "2027-01-08T10:00",
+  "aviso_santiago": "2027-01-07T09:30",
+  "caso_registro": "REG-01",
+  "cuentas_sinteticas": [
+    "demo-1",
+    "demo-2",
+    "demo-3",
+    "demo-4",
+    "demo-5",
+    "demo-6",
+    "demo-7",
+    "demo-8"
+  ],
+  "seleccion_malla": {
+    "semestre_1": [
+      "uchile-derecho/1/Curso libre/Curso libre",
+      "uchile-derecho/1/Electivo abierto/Electivo abierto",
+      "uchile-derecho/1/Filosofía de la Moral/Filosofía de la Moral",
+      "uchile-derecho/1/Historia del Derecho I/Historia del Derecho I",
+      "uchile-derecho/1/Introducción a la Economía/Introducción a la Economía",
+      "uchile-derecho/1/Introducción al Derecho I/Introducción al Derecho I"
+    ],
+    "semestre_2": "uchile-derecho/2/Introducción al Derecho II/Introducción al Derecho II"
+  },
+  "ambiente": {
+    "sistema": "Windows-10-10.0.19045-SP0",
+    "python": "3.12.16",
+    "sqlite": "3.53.1",
+    "flask": "3.1.3",
+    "waitress": "3.0.2",
+    "chromium": "158.0.8127.109",
+    "node": "v24.22.3",
+    "playwright": "1.62.1",
+    "url": "http://127.0.0.1:51778/entreramos"
+  },
+  "casos": {
+    "C01": {
+      "estado": "Satisfactoria",
+      "obtenido": "Las ediciones devolvieron 200 y 409, respectivamente. Quedó «Edición 1» en revisión 2, incluso después del reintento.",
+      "segundos": 0.265
+    },
+    "C02": {
+      "estado": "Satisfactoria",
+      "obtenido": "Estados scheduled → due → read. La primera sesión obtuvo claimed=true y la segunda claimed=false. La lectura se reflejó en ambas.",
+      "segundos": 0.313
+    },
+    "F01": {
+      "estado": "Satisfactoria",
+      "obtenido": "REG-01 con dígito «!» devolvió HTTP 400. REG-01 con dígito válido obtuvo HTTP 200, pending=false y perfil Estudiante al ingresar.",
+      "segundos": 0.203
+    },
+    "F02": {
+      "estado": "Satisfactoria",
+      "obtenido": "Con uchile-derecho/2/Introducción al Derecho II/Introducción al Derecho II devolvió HTTP 400. La solicitud válida devolvió HTTP 200 y dejó inscritos 6 ramos del semestre 1.",
+      "segundos": 0.125
+    },
+    "F03": {
+      "estado": "Satisfactoria",
+      "obtenido": "El término igual al inicio devolvió HTTP 400. La agenda devolvió exactamente una clase nueva, sábado de 14:40 a 15:25.",
+      "segundos": 0.141
+    },
+    "F04": {
+      "estado": "Satisfactoria",
+      "obtenido": "La entrega en el minuto actual (2026-12-09T20:48) devolvió HTTP 400. La entrega futura se guardó con 2027-01-08T10:00.",
+      "segundos": 0.125
+    },
+    "F05": {
+      "estado": "Satisfactoria",
+      "obtenido": "El aviso posterior devolvió HTTP 400. Al ingresar de nuevo, la entrega era 2027-01-10T10:00 y el aviso seguía en 2027-01-07T09:30.",
+      "segundos": 0.25
+    },
+    "F06": {
+      "estado": "Satisfactoria",
+      "obtenido": "Al cerrar, completed=1. Al reabrir, completed=0. El historial conservó ambos motivos.",
+      "segundos": 0.25
+    },
+    "F07": {
+      "estado": "Satisfactoria",
+      "obtenido": "«derecho» devolvió 4 filas con Derecho en la carrera. «eval4-sin-oferta-999» devolvió 0.",
+      "segundos": 0.109
+    },
+    "I01": {
+      "estado": "Satisfactoria",
+      "obtenido": "Chrome guardó «Actividad desde Chrome» con HTTP 200. Una sesión HTTP independiente encontró el mismo registro, ramo demo-1-ramo y entrega 2027-01-08T10:00.",
+      "segundos": 1.334
+    },
+    "I02": {
+      "estado": "Satisfactoria",
+      "obtenido": "El ICS devolvió HTTP 200 y text/calendar. Incluyó el evento con la coma escapada y DTSTART:20270108T130000Z.",
+      "segundos": 0.125
+    },
+    "I03": {
+      "estado": "Satisfactoria",
+      "obtenido": "Formulario, CSS, JavaScript y sesión respondieron HTTP 200 bajo /entreramos. La cookie quedó en /entreramos y /login devolvió 404.",
+      "segundos": 0.187
+    },
+    "R01": {
+      "estado": "Satisfactoria",
+      "obtenido": "La copia restaurada conservó «Entrega restaurada», entrega 2027-01-08T10:00 y aviso 2027-01-07T09:30. Integridad: ok Errores de relación: 0.",
+      "segundos": 0.687
+    },
+    "R02": {
+      "estado": "Satisfactoria",
+      "obtenido": "El lote se rechazó con HTTP 404 («No se encontró el registro en esta agenda.»). La consulta posterior encontró 0 de las 2 filas.",
+      "segundos": 0.11
+    },
+    "S01": {
+      "estado": "Satisfactoria",
+      "obtenido": "HTTP 401. El cuerpo solo incluyó «Inicia sesión para continuar.», sin datos académicos.",
+      "segundos": 0.0
+    },
+    "S02": {
+      "estado": "Satisfactoria",
+      "obtenido": "Estudiante recibió HTTP 403 sin listado. Administrador recibió HTTP 200 con 5 fichas.",
+      "segundos": 0.204
+    },
+    "S03": {
+      "estado": "Satisfactoria",
+      "obtenido": "La agenda asignada devolvió HTTP 200 e incluyó «Entrega de Antonia». La agenda ajena y la escritura devolvieron HTTP 403.",
+      "segundos": 0.109
+    },
+    "S04": {
+      "estado": "Satisfactoria",
+      "obtenido": "Cuatro fallos devolvieron 401 con sesión vigente. El quinto revocó la sesión (401) y el acceso válido recibió 423. A los 15 minutos exactos respondió 200.",
+      "segundos": 0.766
+    },
+    "U01": {
+      "estado": "Satisfactoria",
+      "obtenido": "Tab enfocó Contraseña. Enter mostró «Identificador o contraseña incorrectos.». Tras corregirla y pulsar Enter, apareció Hoy con el perfil Estudiante.",
+      "segundos": 0.74
+    },
+    "U02": {
+      "estado": "Satisfactoria",
+      "obtenido": "Enter seleccionó los días 2026-12-05 y 2026-12-12. Ambos mostraron la clase 14:40–15:25. La página midió 360 px de ancho dentro de una ventana de 360 px.",
+      "segundos": 0.543
+    }
+  }
+}

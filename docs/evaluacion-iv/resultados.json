@@ -1,0 +1,172 @@
+{
+  "version_git": "d0145ac7deba31b745bdd16bee136e467eb69428",
+  "resumen": {
+    "matriz_local": {
+      "documentados": 21,
+      "satisfactorias": 21,
+      "fallidas": 0,
+      "pendientes": 0
+    },
+    "verificaciones_complementarias_alwaysdata": {
+      "documentados": 2,
+      "satisfactorias": 2,
+      "fallidas": 0,
+      "pendientes": 0
+    },
+    "total_documentado": {
+      "documentados": 23,
+      "satisfactorias": 23,
+      "fallidas": 0,
+      "pendientes": 0
+    }
+  },
+  "casos": {
+    "C01": {
+      "estado": "Satisfactoria",
+      "obtenido": "Las ediciones devolvieron 200 y 409, respectivamente. Quedó «Edición 1» en revisión 2, incluso después del reintento.",
+      "segundos": 0.265,
+      "fuente": "resultados-automatizados.json"
+    },
+    "C02": {
+      "estado": "Satisfactoria",
+      "obtenido": "Estados scheduled → due → read. La primera sesión obtuvo claimed=true y la segunda claimed=false. La lectura se reflejó en ambas.",
+      "segundos": 0.313,
+      "fuente": "resultados-automatizados.json"
+    },
+    "F01": {
+      "estado": "Satisfactoria",
+      "obtenido": "REG-01 con dígito «!» devolvió HTTP 400. REG-01 con dígito válido obtuvo HTTP 200, pending=false y perfil Estudiante al ingresar.",
+      "segundos": 0.203,
+      "fuente": "resultados-automatizados.json"
+    },
+    "F02": {
+      "estado": "Satisfactoria",
+      "obtenido": "Con uchile-derecho/2/Introducción al Derecho II/Introducción al Derecho II devolvió HTTP 400. La solicitud válida devolvió HTTP 200 y dejó inscritos 6 ramos del semestre 1.",
+      "segundos": 0.125,
+      "fuente": "resultados-automatizados.json"
+    },
+    "F03": {
+      "estado": "Satisfactoria",
+      "obtenido": "El término igual al inicio devolvió HTTP 400. La agenda devolvió exactamente una clase nueva, sábado de 14:40 a 15:25.",
+      "segundos": 0.141,
+      "fuente": "resultados-automatizados.json"
+    },
+    "F04": {
+      "estado": "Satisfactoria",
+      "obtenido": "La entrega en el minuto actual (2026-12-09T20:48) devolvió HTTP 400. La entrega futura se guardó con 2027-01-08T10:00.",
+      "segundos": 0.125,
+      "fuente": "resultados-automatizados.json"
+    },
+    "F05": {
+      "estado": "Satisfactoria",
+      "obtenido": "El aviso posterior devolvió HTTP 400. Al ingresar de nuevo, la entrega era 2027-01-10T10:00 y el aviso seguía en 2027-01-07T09:30.",
+      "segundos": 0.25,
+      "fuente": "resultados-automatizados.json"
+    },
+    "F06": {
+      "estado": "Satisfactoria",
+      "obtenido": "Al cerrar, completed=1. Al reabrir, completed=0. El historial conservó ambos motivos.",
+      "segundos": 0.25,
+      "fuente": "resultados-automatizados.json"
+    },
+    "F07": {
+      "estado": "Satisfactoria",
+      "obtenido": "«derecho» devolvió 4 filas con Derecho en la carrera. «eval4-sin-oferta-999» devolvió 0.",
+      "segundos": 0.109,
+      "fuente": "resultados-automatizados.json"
+    },
+    "I01": {
+      "estado": "Satisfactoria",
+      "obtenido": "Chrome guardó «Actividad desde Chrome» con HTTP 200. Una sesión HTTP independiente encontró el mismo registro, ramo demo-1-ramo y entrega 2027-01-08T10:00.",
+      "segundos": 1.334,
+      "fuente": "resultados-automatizados.json"
+    },
+    "I02": {
+      "estado": "Satisfactoria",
+      "obtenido": "El ICS devolvió HTTP 200 y text/calendar. Incluyó el evento con la coma escapada y DTSTART:20270108T130000Z.",
+      "segundos": 0.125,
+      "fuente": "resultados-automatizados.json"
+    },
+    "I03": {
+      "estado": "Satisfactoria",
+      "obtenido": "Formulario, CSS, JavaScript y sesión respondieron HTTP 200 bajo /entreramos. La cookie quedó en /entreramos y /login devolvió 404.",
+      "segundos": 0.187,
+      "fuente": "resultados-automatizados.json"
+    },
+    "I04": {
+      "estado": "Satisfactoria",
+      "obtenido": "WinForms guardó «I04 Actividad desde Windows» y una sesión independiente de Chrome leyó una sola coincidencia en Formación Ciudadana con fecha 2026-12-10T09:00. La API local devolvió HTTP 200.",
+      "fuente": "caso-I04.json"
+    },
+    "R01": {
+      "estado": "Satisfactoria",
+      "obtenido": "La copia restaurada conservó «Entrega restaurada», entrega 2027-01-08T10:00 y aviso 2027-01-07T09:30. Integridad: ok Errores de relación: 0.",
+      "segundos": 0.687,
+      "fuente": "resultados-automatizados.json"
+    },
+    "R02": {
+      "estado": "Satisfactoria",
+      "obtenido": "El lote se rechazó con HTTP 404 («No se encontró el registro en esta agenda.»). La consulta posterior encontró 0 de las 2 filas.",
+      "segundos": 0.11,
+      "fuente": "resultados-automatizados.json"
+    },
+    "S01": {
+      "estado": "Satisfactoria",
+      "obtenido": "HTTP 401. El cuerpo solo incluyó «Inicia sesión para continuar.», sin datos académicos.",
+      "segundos": 0.0,
+      "fuente": "resultados-automatizados.json"
+    },
+    "S02": {
+      "estado": "Satisfactoria",
+      "obtenido": "Estudiante recibió HTTP 403 sin listado. Administrador recibió HTTP 200 con 5 fichas.",
+      "segundos": 0.204,
+      "fuente": "resultados-automatizados.json"
+    },
+    "S03": {
+      "estado": "Satisfactoria",
+      "obtenido": "La agenda asignada devolvió HTTP 200 e incluyó «Entrega de Antonia». La agenda ajena y la escritura devolvieron HTTP 403.",
+      "segundos": 0.109,
+      "fuente": "resultados-automatizados.json"
+    },
+    "S04": {
+      "estado": "Satisfactoria",
+      "obtenido": "Cuatro fallos devolvieron 401 con sesión vigente. El quinto revocó la sesión (401) y el acceso válido recibió 423. A los 15 minutos exactos respondió 200.",
+      "segundos": 0.766,
+      "fuente": "resultados-automatizados.json"
+    },
+    "U01": {
+      "estado": "Satisfactoria",
+      "obtenido": "Tab enfocó Contraseña. Enter mostró «Identificador o contraseña incorrectos.». Tras corregirla y pulsar Enter, apareció Hoy con el perfil Estudiante.",
+      "segundos": 0.74,
+      "fuente": "resultados-automatizados.json"
+    },
+    "U02": {
+      "estado": "Satisfactoria",
+      "obtenido": "Enter seleccionó los días 2026-12-05 y 2026-12-12. Ambos mostraron la clase 14:40–15:25. La página midió 360 px de ancho dentro de una ventana de 360 px.",
+      "segundos": 0.543,
+      "fuente": "resultados-automatizados.json"
+    }
+  },
+  "verificaciones_complementarias_alwaysdata": {
+    "P01": {
+      "prueba": "Acceso y permisos por perfil en Alwaysdata",
+      "estado": "Satisfactoria",
+      "obtenido": "El 10 de diciembre de 2026, Alwaysdata devolvió «Permiso de administración requerido» a la sesión de estudiante al consultar el listado. La sesión de administrador cargó el listado de Alumnos.",
+      "fuente": "caso-P01.json"
+    },
+    "P02": {
+      "prueba": "Sincronización Windows–web en Alwaysdata",
+      "estado": "Satisfactoria",
+      "obtenido": "El 9 de diciembre de 2026, la búsqueda pasó de cero a una coincidencia en la web de Alwaysdata tras guardar en WinForms y recargar el sitio con la misma cuenta estudiantil. Coincidieron el título, el ramo, la entrega y la prioridad; ambas interfaces mostraron la misma marca de creación.",
+      "fuente": "caso-P02.json"
+    }
+  },
+  "consultas_publicas_sin_sesion": "resultados-publicacion.json",
+  "antecedente_historico_alwaysdata": {
+    "fecha": "2026-12-03",
+    "entorno": "Alwaysdata",
+    "fuente": "https://github.com/richardfloresb13-commits/agenda_academica/blob/d0145ac7deba31b745bdd16bee136e467eb69428/Servidor/Agenda-Academica-Servidor/PRUEBAS.md#entrega-publicada-el-3-de-diciembre-de-2026",
+    "alcance": "El registro de la entrega documenta el ingreso de un administrador y un estudiante. También documenta que Windows leyó una actividad creada en la web y que una sesión web independiente leyó una edición guardada desde Windows.",
+    "contabilizado_en_la_matriz_local": false
+  }
+}

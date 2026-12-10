@@ -1,0 +1,58 @@
+{
+  "caso": "P02",
+  "prueba": "Sincronización Windows–web en Alwaysdata",
+  "entorno": "Producción en Alwaysdata",
+  "url": "https://alexanderpaz.alwaysdata.net/entreramos/actividades",
+  "fecha": "2026-12-09",
+  "zona_horaria": "America/Santiago",
+  "estado": "Satisfactoria",
+  "cliente_origen": "Academia.exe (WinForms), release windows-2026.12.03",
+  "cliente_destino": "Web de EntreRamos en Alwaysdata, sesión independiente en el navegador",
+  "perfil": "Estudiante, misma cuenta de demostración en ambos clientes",
+  "prerrequisitos": [
+    "Cliente Windows publicado y sitio de Alwaysdata accesibles.",
+    "Cuenta estudiantil de demostración autenticada en ambos clientes y con permiso de escritura.",
+    "Ramo inscrito en la malla de la cuenta."
+  ],
+  "datos": {
+    "titulo": "P02 Sincronización Windows web 2026-12-09",
+    "ramo": "Introducción a la Programación Segura",
+    "tipo": "Prueba",
+    "prioridad": "Media",
+    "entrega_santiago": "2026-12-10T09:00:00-03:00",
+    "aviso_activado": false
+  },
+  "pasos": [
+    "Buscar el título exacto en la web antes de crear el registro.",
+    "En Windows, crear y guardar la actividad con los datos de ensayo y el aviso desactivado.",
+    "Comprobar que Actividades de Windows contiene la fila y abrir su detalle.",
+    "Recargar la página de actividades de Alwaysdata, buscar el título y abrir el único resultado.",
+    "Comparar el título, el plazo, la prioridad y la marca de creación. Comprobar el ramo en la web contra el seleccionado en Windows."
+  ],
+  "esperado": "La actividad guardada desde Windows aparece una sola vez tras recargar la web y conserva los datos de ensayo.",
+  "obtenido": {
+    "coincidencias_web_antes": 0,
+    "mensaje_web_antes": "Sin actividades",
+    "coincidencias_windows_despues": 1,
+    "coincidencias_web_despues": 1,
+    "creacion_utc_en_ambos_historiales": "2026-12-10T02:58:26+00:00",
+    "creacion_santiago": "2026-12-09T23:58:26-03:00",
+    "evento_en_ambos_historiales": "new-activity",
+    "observacion": "Coincidieron el título, el ramo, la entrega y la prioridad. El tipo Prueba se comprobó en Windows."
+  },
+  "capturas": [
+    {
+      "archivo": "capturas/P02-alwaysdata-windows.png",
+      "descripcion": "Windows. Detalle de la actividad recién guardada.",
+      "capturada_en": "2026-12-09T23:59:09-03:00",
+      "sha256": "6d450566498c54ab87f88e4907249700ab2881da3e4a705a1c6215c1e5306781"
+    },
+    {
+      "archivo": "capturas/P02-alwaysdata-web.png",
+      "descripcion": "Alwaysdata. Detalle de la misma actividad luego de recargar la página.",
+      "capturada_en": "2026-12-09T23:58:57-03:00",
+      "sha256": "c4ed09dc75ad55a10c6dbef3ae4cf6f8450a0a09748154f27dd8f2b8a55b540e"
+    }
+  ],
+  "privacidad": "Se recortaron las capturas para omitir el nombre del perfil y la identidad que aparece en el historial web."
+}

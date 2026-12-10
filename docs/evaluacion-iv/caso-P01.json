@@ -1,0 +1,59 @@
+{
+  "caso": "P01",
+  "prueba": "Acceso y permisos por perfil en Alwaysdata",
+  "entorno": "Producción en Alwaysdata",
+  "fecha": "2026-12-10",
+  "zona_horaria": "America/Santiago",
+  "estado": "Satisfactoria",
+  "prerrequisitos": [
+    "Sitio publicado en Alwaysdata disponible.",
+    "Sesión autenticada como Estudiante.",
+    "Cuenta autorizada con perfil Administrador para iniciar una segunda sesión."
+  ],
+  "datos": {
+    "ruta_panel_administrativo": "https://alexanderpaz.alwaysdata.net/entreramos/administracion",
+    "ruta_api_listado": "https://alexanderpaz.alwaysdata.net/entreramos/api/alumnos",
+    "perfiles": [
+      "Estudiante",
+      "Administrador"
+    ]
+  },
+  "pasos": [
+    "Con la sesión de estudiante, abrir la ruta de administración y anotar la pantalla resultante.",
+    "Consultar el listado desde esa misma sesión de estudiante y registrar el mensaje.",
+    "Cerrar la sesión e iniciar sesión con la cuenta autorizada de administrador.",
+    "Abrir el panel Alumnos y comprobar que se carga el listado."
+  ],
+  "esperado": "Estudiante conserva el acceso a su agenda y recibe una denegación del listado. Administrador puede abrir el panel y ver el listado.",
+  "obtenido": {
+    "estudiante": {
+      "perfil_observado": "Estudiante",
+      "pantalla_resultante": "Hoy",
+      "url_final": "https://alexanderpaz.alwaysdata.net/entreramos/hoy",
+      "respuesta_listado": "Permiso de administración requerido.",
+      "observado_en": "2026-12-10T00:05:56-03:00"
+    },
+    "administrador": {
+      "perfil_observado": "Administrador",
+      "url_final": "https://alexanderpaz.alwaysdata.net/entreramos/administracion",
+      "panel_visible": "Alumnos",
+      "listado_cargado": true,
+      "observado_en": "2026-12-10T00:07:25-03:00"
+    }
+  },
+  "capturas": [
+    {
+      "archivo": "capturas/P01-estudiante-denegado.png",
+      "descripcion": "La API devuelve la denegación al perfil de estudiante.",
+      "capturada_en": "2026-12-10T00:05:56-03:00",
+      "sha256": "3e4c3b9c94db75bd4b460cc9d77ce43c0e38f038391a201853af366fd6b1be79"
+    },
+    {
+      "archivo": "capturas/P01-administracion-alumnos.png",
+      "descripcion": "El perfil de administración carga el listado de Alumnos.",
+      "capturada_en": "2026-12-10T00:07:25-03:00",
+      "sha256": "b040c21c594a79e553305691a1d9af29f56b297b56ad5a06660816bbfadac84e"
+    }
+  ],
+  "privacidad": "Se recortó el perfil de la cuenta y se cubrieron los datos personales de la fila visible. Se conservaron el encabezado del listado y el contador de resultados."
+}

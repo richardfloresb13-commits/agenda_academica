@@ -1,0 +1,57 @@
+{
+  "fecha_santiago": "2026-12-09",
+  "alwaysdata_consultas_sin_sesion": [
+    {
+      "ruta": "https://alexanderpaz.alwaysdata.net/entreramos/",
+      "http": 200
+    },
+    {
+      "ruta": "https://alexanderpaz.alwaysdata.net/entreramos/health",
+      "http": 200,
+      "cuerpo": {
+        "estado": "disponible"
+      }
+    },
+    {
+      "ruta": "https://alexanderpaz.alwaysdata.net/entreramos/api/session",
+      "http": 401
+    },
+    {
+      "ruta": "https://alexanderpaz.alwaysdata.net/entreramos/api/inventada",
+      "http": 404
+    }
+  ],
+  "distribucion_windows": {
+    "release": "https://github.com/richardfloresb13-commits/agenda_academica/releases/tag/windows-2026.12.03",
+    "commit_etiquetado": "7dd74e35140094256cfc669b6962f7b354756263",
+    "archivo": "EntreRamos-Windows-Alwaysdata.zip",
+    "sha256_zip_concordante_con_github": "4d55991fecee181f33e7219b3ea8309b44cd0812eacae2bcbf26d30d4fa540e2",
+    "sha256_academia_exe_concordante_con_el_prototipo": "577aa3a01e8b3501b388595c9840f70ea8cf8eaca20e731a6e54d74995fc1bc1",
+    "compilacion_desde_fuentes_en_modo_publicado": "Satisfactoria"
+  },
+  "ultima_comprobacion_publica_sin_sesion": {
+    "fin_santiago": "2026-12-09T23:17:41-03:00",
+    "respuestas": [
+      {
+        "ruta": "https://alexanderpaz.alwaysdata.net/entreramos/",
+        "http": 200
+      },
+      {
+        "ruta": "https://alexanderpaz.alwaysdata.net/entreramos/health",
+        "http": 200,
+        "cuerpo": {
+          "estado": "disponible"
+        }
+      },
+      {
+        "ruta": "https://alexanderpaz.alwaysdata.net/entreramos/api/session",
+        "http": 401
+      },
+      {
+        "ruta": "https://alexanderpaz.alwaysdata.net/entreramos/api/inventada",
+        "http": 404
+      }
+    ],
+    "alcance": "Disponibilidad y respuestas públicas por HTTP"
+  }
+}

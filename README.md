@@ -37,6 +37,7 @@ El cliente de Windows usa C# y WinForms. La interfaz web usa HTML, CSS y JavaScr
 - [API, rutas y arranque local](Servidor/Agenda-Academica-Servidor/README.md)
 - [Despliegue en Alwaysdata, respaldo y recuperación](Servidor/Agenda-Academica-Servidor/GUIA_SERVIDOR.md)
 - [Pruebas de la entrega y resultados](Servidor/Agenda-Academica-Servidor/PRUEBAS.md)
+- [Evaluación IV de Ingeniería de Software](docs/evaluacion-iv/README.md)
 - [Ficha en móvil](docs/ficha-360.png) · [Alumnos en escritorio](docs/alumnos-escritorio.png) · [Aviso en móvil](docs/aviso-360.png)
 
 En PowerShell, ejecuta `.\Fuentes\Compilar.ps1` para reconstruir el cliente de desarrollo. Agrega `-Publicado` para integrar la dirección de Alwaysdata. Los cambios de código que subas a GitHub se incorporan al sitio web cuando se despliega una nueva versión en Alwaysdata.

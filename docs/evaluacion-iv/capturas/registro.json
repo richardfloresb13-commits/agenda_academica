@@ -1,0 +1,70 @@
+{
+  "version_git": "d0145ac7deba31b745bdd16bee136e467eb69428",
+  "inicio_santiago": "2026-12-09T21:02-03:00",
+  "navegador": "158.0.8127.109",
+  "entorno": "API y web local con base temporal",
+  "casos": {
+    "I01": {
+      "estado": "Satisfactoria",
+      "obtenido": "Chrome guardó «Actividad desde Chrome» con HTTP 200. Una sesión HTTP independiente encontró el mismo registro, ramo demo-1-ramo y entrega 2027-01-08T10:00.",
+      "segundos": 1.368
+    },
+    "U01": {
+      "estado": "Satisfactoria",
+      "obtenido": "Tab enfocó Contraseña. Enter mostró «Identificador o contraseña incorrectos.». Tras corregirla y pulsar Enter, apareció Hoy con el perfil Estudiante.",
+      "segundos": 0.855
+    },
+    "U02": {
+      "estado": "Satisfactoria",
+      "obtenido": "Enter seleccionó los días 2026-12-05 y 2026-12-12. Ambos mostraron la clase 14:40–15:25. La página midió 360 px de ancho dentro de una ventana de 360 px.",
+      "segundos": 0.64
+    }
+  },
+  "archivos": [
+    {
+      "archivo": "I01-actividad-guardada.png",
+      "caso": "I01",
+      "pixeles": [
+        1112,
+        396
+      ],
+      "sha256": "b423c8f72d14cb381eb1e32b9adc7167fba7b92b95d3dedc0138c331c6903ec1"
+    },
+    {
+      "archivo": "U01-error-ingreso.png",
+      "caso": "U01",
+      "pixeles": [
+        479,
+        396
+      ],
+      "sha256": "984aa415105c2fd92064697531771b5aff7b95601fd599e32fd0fbfedb8becfa"
+    },
+    {
+      "archivo": "U01-ingreso-recuperado.png",
+      "caso": "U01",
+      "pixeles": [
+        1366,
+        800
+      ],
+      "sha256": "259ee1e96cfee7c42b7f6cfda08eff37bbb9fddb72cdbfcaba309ccf0f91a91b"
+    },
+    {
+      "archivo": "U02-calendario-sabado-1.png",
+      "caso": "U02",
+      "pixeles": [
+        360,
+        860
+      ],
+      "sha256": "8d035e4f54bf4169e80d880c89abf4aee6fe5fc217c9f9f712b6d1e05378e43c"
+    },
+    {
+      "archivo": "U02-calendario-sabado-2.png",
+      "caso": "U02",
+      "pixeles": [
+        360,
+        860
+      ],
+      "sha256": "b0b475038ed7e999e4ad063e1cc3fde0c29e9ba5886e0472087cefc2bda707c4"
+    }
+  ]
+}

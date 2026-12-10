@@ -1,0 +1,46 @@
+{
+  "caso": "I04",
+  "estado": "Satisfactoria",
+  "version_git": "d0145ac7deba31b745bdd16bee136e467eb69428",
+  "inicio_santiago": "2026-12-09T21:14-03:00",
+  "entorno": {
+    "api": "http://127.0.0.1:52472/entreramos",
+    "base": "SQLite temporal",
+    "cuenta": "demo-1",
+    "cliente": "Academia.exe compilado en modo local",
+    "navegador": "158.0.8127.109",
+    "dotnet_framework": "4.8.1",
+    "dotnet_release": 533325
+  },
+  "coincidencias_antes": 0,
+  "coincidencias_despues": 1,
+  "lectura_http": 200,
+  "datos": {
+    "id": "9b1799a0f48c4861b98389bba6edffc4",
+    "title": "I04 Actividad desde Windows",
+    "subject": "demo-1-ramo",
+    "subjectName": "Formación Ciudadana",
+    "due": "2026-12-10T09:00",
+    "type": "Prueba",
+    "priority": "Media",
+    "alarm_enabled": false
+  },
+  "capturas": [
+    {
+      "archivo": "capturas/I04-guardado-winforms.png",
+      "pixeles": [
+        1066,
+        753
+      ],
+      "sha256": "4ce0b1f09a149b0495dd5eb583e752f6aac1259ba2db9f521290cfcbb76ffa80"
+    },
+    {
+      "archivo": "capturas/I04-lectura-web.png",
+      "pixeles": [
+        1112,
+        396
+      ],
+      "sha256": "1cc86e78197fcf3d9280eccbd004ad83c80a75381ca52eb3fe2a218e0e1cd01c"
+    }
+  ]
+}
